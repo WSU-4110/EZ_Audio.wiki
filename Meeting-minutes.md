@@ -6,6 +6,6 @@ Keyboard Warriors - Scrum meeting summaries
 Jack: Using youtube-dl to download video, transcode video to audio, select bitrate of transcoding
 Khaled: 
 Omar: 
-Yousif: 
+Yousif: Front page UI and Library
 
 10/9 - Yousif not present due to car trouble. Remaining team members agreed to update this wiki page after each meeting to document progress and provide "paper trail". Team members including Khaled agreed to change his sprint 1 features to avoid working on queuing system. Since architecture and design is not yet a finished topic in lecture, Jack urged the team to avoid architectural decisions at this stage. Team agreed. Team will be working on independent and not architecture-related features for first sprint.
