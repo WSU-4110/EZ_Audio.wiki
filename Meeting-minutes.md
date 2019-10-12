@@ -1,6 +1,6 @@
 Keyboard Warriors - Scrum meeting summaries
 
-**10/2 **- Team members clarified what was required for Assignment #2. All agreed to select their own features to be developed for sprint 1.
+**10/2**- Team members clarified what was required for Assignment #2. All agreed to select their own features to be developed for sprint 1.
 
 **10/7** - Team members reported their own features to be developed for sprint 1. They are as follows:
 Jack: Using youtube-dl to download video, transcode video to audio, select bitrate of transcoding
