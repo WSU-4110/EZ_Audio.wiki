@@ -8,7 +8,7 @@ Jack: Using youtube-dl to download video, transcode video to audio, select bitra
 
 Khaled: 
 
-Omar: 
+Omar: Validate a YouTube video URL and Validate a video URL
 
 Yousif: Front page UI and Library
 
