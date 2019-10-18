@@ -12,18 +12,18 @@ To implement the functional fundamental features, so application be able to git 
 
 # User Stories:
 
-* As a user, I want to be able to select a file from the library, so I can upload it to the cloud drive.
-* As a user, I want to be able to connect to a cloud drive, so I can download and upload files to it. 
-* As a user, I need to click on a button, so it took me back from the cloud drive to the application. 
+1. As a user, I want to be able to select a file from the library, so I can upload it to the cloud drive.
+1. As a user, I want to be able to connect to a cloud drive, so I can download and upload files to it. 
+1. As a user, I need to click on a button, so it took me back from the cloud drive to the application. 
 
 # Tasks:
  
-* Implement a button, so when it is clicked it takes you to the cloud drive process. 
-* Have the ability to select a file from the library.
-* Implement a button so when it clicked it took you to the cloud drive.
-* Implement the code so the user can connect to the cloud drive. 
-* Implement the code so the file can be upload to the cloud drive.  
-* Implement a button so when it is clicked it took you back to the application. 
+1. Implement a button, so when it is clicked it takes you to the cloud drive process. 
+1. Have the ability to select a file from the library.
+1. Implement a button so when it clicked it took you to the cloud drive.
+1. Implement the code so the user can connect to the cloud drive. 
+1. Implement the code so the file can be upload to the cloud drive.  
+1. Implement a button so when it is clicked it took you back to the application. 
 
 
 ## Meeting Minutes 
