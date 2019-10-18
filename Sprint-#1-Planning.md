@@ -26,7 +26,7 @@ Overall:
 * Implement a button so when it is clicked it took you back to the application. 
 
 
-Keyboard Warriors - Scrum meeting summaries
+## Meeting Minutes 
 
 **10/2**- Team members clarified what was required for Assignment #2. All agreed to select their own features to be developed for sprint 1.
 
