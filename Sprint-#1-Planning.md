@@ -4,6 +4,7 @@ To implement the functional fundamental features, so application be able to git 
 # Team capacity:
 ### Jack: 
 ### Yousif:
+* 2 hours outside class daily.
 ### Omer:
 ### Khaled: 
 * 2 hours during or after class work per week
