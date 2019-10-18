@@ -1,10 +1,38 @@
+# Sprint Goal: 
+To implement the functional fundamental features, so application be able to git URL, validate it, transcode to mp3, save it to the library, and upload it to cloud drive.  
+
+# Team capacity:
+## Jack: 
+## Yousif:
+## Omer:
+## Khaled: 
+* 2 hours during or after class work per week
+* 3 hours outside the classroom per week 
+Overall: 
+
+# User Stories:
+
+* As a user, I want to be able to select a file from the library, so I can upload it to the cloud drive.
+* As a user, I want to be able to connect to a cloud drive, so I can download and upload files to it. 
+* As a user, I need to click on a button, so it took me back from the cloud drive to the application. 
+
+# Tasks:
+ 
+* Implement a button, so when it is clicked it takes you to the cloud drive process. 
+* Have the ability to select a file from the library.
+* Implement a button so when it clicked it took you to the cloud drive.
+* Implement the code so the user can connect to the cloud drive. 
+* Implement the code so the file can be upload to the cloud drive.  
+* Implement a button so when it is clicked it took you back to the application. 
+
+
 Keyboard Warriors - Scrum meeting summaries
 
 **10/2**- Team members clarified what was required for Assignment #2. All agreed to select their own features to be developed for sprint 1.
 
 **10/7** - Team members reported their own features to be developed for sprint 1. They are as follows:
 
-Jack: Using youtube-dl to download video, transcode video to audio, select bitrate of transcoding
+Jack: Using youtube-dl to download video, tanranscode video to audio, select bitrate of transcoding
 
 Khaled: 
 
