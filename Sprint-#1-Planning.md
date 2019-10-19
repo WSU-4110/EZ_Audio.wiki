@@ -6,6 +6,9 @@ To implement the functional fundamental features, so application be able to git 
 ### Yousif:
 * 2 hours outside class daily.
 ### Omer:
+* 2 hours after class work per week
+* 2 hours outside the classroom per week 
+
 ### Khaled: 
 * 2 hours during or after class work per week
 * 3 hours outside the classroom per week 
