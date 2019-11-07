@@ -18,4 +18,6 @@ Yousif: Frontpage UI and Library
 
 **10/21** Jack reported that he was not done with his features. Omar had some mostly done work to report. Yousif wasn't sure what he could show at the demo. Khaled was stuck due to neither Google Drive nor Dropbox nor Onedrive having a simple C++ API. He said he would sleep on the problem and pick other features to implement before Sprint 1 demo.
 
+**10/28**_ Sprint 1 demo_
 
+**10/30** Sprint 1 retrospective and Sprint 2 planning. Team was frustrated by tech stacks being harder to work with than anticipated. Decided to start project over in Python. See: Sprint 1 Retrospective for more details
