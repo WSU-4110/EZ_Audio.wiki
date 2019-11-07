@@ -23,3 +23,5 @@ Yousif: Frontpage UI and Library
 **10/30** Sprint 1 retrospective and Sprint 2 planning. Team was frustrated by tech stacks being harder to work with than anticipated. Decided to start project over in Python. See: Sprint 1 Retrospective for more details
 
 **11/4** Omar/Khaled/Yousif met to discuss their planned features for sprint 2. Each picked their own.
+
+**11/6** Team explored viability of their selected features. UI framework was left to Yousif's discretion. Not much progress to report.
