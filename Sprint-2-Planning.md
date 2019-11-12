@@ -19,10 +19,14 @@ text
 # User Stories:
 
 1. As a user, I'd like to have videos easily downloaded and transcoded in just one button press
-1. o
-1. e
+1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.  
+1. As a user, I want to be able to upload my files to google drive, so I can view them on other devices.  
 1. u
 
 # Tasks:
  
-1. aoeu
+1. Enable google drive API (user story 2)
+1. Download the credinoals file for the API. (user story 2)
+1. Get autherstion by signing into google account. (user story 2) 
+1. Select file from the library. (user story 3)
+1. Upload the file to google drive. (user story 3)
