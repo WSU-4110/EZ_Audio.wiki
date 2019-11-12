@@ -18,7 +18,7 @@ text
 
 # User Stories:
 
-1. a
+1. As a user, I'd like to have videos easily downloaded and transcoded in just one button press
 1. o
 1. e
 1. u
