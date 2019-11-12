@@ -1,6 +1,7 @@
 # Sprint Goal: 
-text
-
+The goal of this sprint is:
+* Implement the features that each member is assigned to complete in this sprint.
+* combined all the features from sprint one and two so that it works as one project. 
 # Team capacity:
 ### Jack: 
 * 7 Hours/wk outside of class time
@@ -13,7 +14,7 @@ text
 
 ### Khaled: 
 * 2 hours during or after class work per week
-* 3 hours outside the classroom per week 
+* 5 hours outside the classroom per week 
 ### Overall: 
 
 # User Stories:
