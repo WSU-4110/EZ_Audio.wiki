@@ -22,7 +22,7 @@ The goal of this sprint is:
 1. As a user, I'd like to have videos easily downloaded and transcoded in just one button press
 1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.  
 1. As a user, I want to be able to upload my files to google drive, so I can view them on other devices.  
-1. u
+1. As a user, I want the to select whether I want to listen to AAC (M4A) or MP3 files
 
 # Tasks:
  
@@ -31,3 +31,5 @@ The goal of this sprint is:
 1. Get autherstion by signing into google account. (user story 2) 
 1. Select file from the library. (user story 3)
 1. Upload the file to google drive. (user story 3)
+1. Set up GUI to be able to select either MP3 or M4A file types (user story 4)
+1. Have downloading and transcoding be executed from main function code (user story 1)
