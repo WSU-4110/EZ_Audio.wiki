@@ -25,3 +25,5 @@ Yousif: Frontpage UI and Library
 **11/4** Omar/Khaled/Yousif met to discuss their planned features for sprint 2. Each picked their own.
 
 **11/6** Team explored viability of their selected features. UI framework was left to Yousif's discretion. Not much progress to report.
+
+**11/11** Omar/Jack/Khaled met via Discord. Jack had some work in progress but would soon have it done. Omar/Khaled had some preliminary work but nothing to show off yet. Team agreed on how to do Assignment 5.
