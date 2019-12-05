@@ -29,3 +29,5 @@ Yousif: Frontpage UI and Library
 **11/11** Omar/Jack/Khaled met via Discord. Jack had some work in progress but would soon have it done. Omar/Khaled had some preliminary work but nothing to show off yet. Team agreed on how to do Assignment 5.
 
 **12/2** Team reported their progress and pushed changes just before meeting. Each member explained what they'd done. Team agreed on what each member would show for demo 3. Agreed on meeting early before demo 3. Resolved dispute over interface (whether or not there was enough time to integrate features from seperate windows into one).
+
+**12/4** Team agreed on 12/2 to meet on this day, but meeting had to be canceled after everybody dipped out without saying a word
