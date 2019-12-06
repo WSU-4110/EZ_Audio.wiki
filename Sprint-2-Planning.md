@@ -18,18 +18,28 @@ The goal of this sprint is:
 ### Overall: 
 
 # User Stories:
-
+## Jack
 1. As a user, I'd like to have videos easily downloaded and transcoded in just one button press
-1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.  
-1. As a user, I want to be able to upload my files to google drive, so I can view them on other devices.  
-1. As a user, I want the to select whether I want to listen to AAC (M4A) or MP3 files
+## Yousif
+1. As a user, I want the to select whether I want to listen to AAC (M4A) or MP3 files.
+## Omar 
+
+## Khaled
+1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.
+1. As a user, I want the application to remember the cloud drive information, so I don't have to sign again.
 
 # Tasks:
- 
-1. Enable google drive API (user story 2)
-1. Download the credinoals file for the API. (user story 2)
-1. Get autherstion by signing into google account. (user story 2) 
-1. Select file from the library. (user story 3)
-1. Upload the file to google drive. (user story 3)
-1. Set up GUI to be able to select either MP3 or M4A file types (user story 4)
+
+## Jack
 1. Have downloading and transcoding be executed from main function code (user story 1)
+
+## Yousif
+1. Set up GUI to be able to select either MP3 or M4A file types (user story 4)
+
+## Omar 
+
+## Khaled
+1. Implement a button to take to the process of connecting to the google drive. (1)
+1. Get authorization by signing into a google account. (1)
+1. Download the credentials file for the Google API. (2)
+1. Give a message to the user if the credentials file for the Google API already exists. (2)
