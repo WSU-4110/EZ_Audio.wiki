@@ -1,6 +1,6 @@
 # Sprint Goal: 
 The goal of this sprint is:
-* The main goal of this sprint is to ingtare everything and get ready to submit the project. 
+* The main goal of this sprint is to integrate everything and get ready to submit the project. 
 * Also, Finish implementing all the features that each member is assigned to complete for the term project.
 
 # Team capacity:
@@ -19,6 +19,7 @@ The goal of this sprint is:
 ### Overall: 
 
 # User Stories:
+
 
 1. As a user, I'd like to have videos easily downloaded and transcoded in just one button press
 1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.  
