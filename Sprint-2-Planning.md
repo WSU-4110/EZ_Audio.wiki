@@ -23,6 +23,7 @@ The goal of this sprint is:
 ## Yousif
 1. As a user, I want the to select whether I want to listen to AAC (M4A) or MP3 files.
 ## Omar 
+1. As a user, i want to sort my files in by date the file was downloaded ,name of the file ,or by channel name.
 
 ## Khaled
 1. As a user, I want to be able to connect to google drive, so I can use the cloud storage.
