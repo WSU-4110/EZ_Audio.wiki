@@ -38,6 +38,7 @@ The goal of this sprint is:
 1. Set up GUI to be able to select either MP3 or M4A file types (user story 4)
 
 ## Omar 
+1. Implement a button to sort in either by date, by file name, or by channel name.
 
 ## Khaled
 1. Implement a button to take to the process of connecting to the google drive. (1)
