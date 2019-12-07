@@ -45,3 +45,16 @@ The goal of this sprint is:
 1. Get authorization by signing into a google account. (1)
 1. Download the credentials file for the Google API. (2)
 1. Give a message to the user if the credentials file for the Google API already exists. (2)
+
+
+# Sprint Backlog 
+
+## Jack
+
+## Yousif
+
+## Omar 
+
+## Khaled 
+* worked on connecting to Google drive ( 2 weeks  10 hours)
+* Worked on saving credentials information (2 weeks 10 Hours)
