@@ -45,4 +45,14 @@ To implement the functional fundamental features, so application be able to git 
 * Converting Function should only take one URL from the list to convert it. (story 3)
 * The URL Should be deleted from the list after converting it. (story 4)
 
+# Sprint Backlog 
 
+## Jack
+
+## Yousif
+
+## Omar 
+
+## Khaled 
+* Implemented adding URL functionality ( 2 weeks  10 hours)
+* Implemented the converting functionality (2 weeks 10 Hours)
