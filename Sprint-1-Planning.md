@@ -15,6 +15,7 @@ To implement the functional fundamental features, so application be able to git 
 * 2 hours during or after class work per week
 * 3 hours outside the classroom per week 
 ### Overall: 
+* 30 hours per week
 
 # User Stories:
 ## Jack
