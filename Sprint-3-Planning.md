@@ -24,6 +24,7 @@ The goal of this sprint is:
 ## Yousif
 
 ## Omar 
+1. As a user, i want to be notified before any file being deleted.
 
 ## Khaled
 1. As a user, I want to be able to upload my files to google drive, so I can view them on other devices.
@@ -36,6 +37,7 @@ The goal of this sprint is:
 ## Yousif
 
 ## Omar 
+1. Give a message to tell the user to confirm that he want to delete that pacific file.
 
 ## Khaled
 1. Implement a button to take you to the process of uploading the file. (1)
